@@ -27,7 +27,7 @@
     "devDependencies": {
         "@types/js-yaml": "^4.0.9",
         "@types/markdown-it": "^14.2.0",
-        "@vitejs/plugin-vue": "^6.1.1",
+        "@vitejs/plugin-vue": "^6.1.2",
         "typescript": "^6.0.3",
         "vite": "^8.4.3",
         "vue-tsc": "^3.4.1"
